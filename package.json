@@ -20,7 +20,7 @@
     "chart.js": "^4.4.8",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
+    "express": "^4.22.3",
     "lucide-react": "^0.485.0",
     "moralis": "^2.27.2",
     "react": "^19.1.0",
